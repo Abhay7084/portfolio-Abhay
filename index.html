@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhay Tiwari - Web Developer Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-mode">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">AT</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" id="themeToggle" title="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" title="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="three-container" id="threeContainer"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="word">Creative</span>
+                    <span class="word">Web</span>
+                    <span class="word">Developer</span>
+                </h1>
+                <p class="hero-subtitle">Building innovative digital experiences with modern technologies</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm Abhay Tiwari, a passionate web developer with expertise in building scalable, user-centric applications. With a focus on modern technologies and clean code, I create digital solutions that make an impact.</p>
+                    <p>My journey in web development has led me to master full-stack development, real-time collaboration systems, and progressive web applications. I believe in continuous learning and pushing the boundaries of what's possible on the web.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>15+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3>30+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat">
+                            <h3>2+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="floating-card">
+                        <div class="card-content">
+                            <i class="fas fa-code"></i>
+                            <p>Full Stack Developer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+<section id="projects" class="projects">
+    <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-image project-image-1">
+                    <div class="project-overlay">
+                        <h4>EduLearn Pro</h4>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>EduLearn Pro - Online Learning Platform</h3>
+                    <p>A comprehensive e-learning platform where students can enroll in courses, watch high-quality video lectures, take interactive quizzes, and track their progress in real-time. Features include personalized learning paths, instructor dashboards, certificate generation, and payment integration with Stripe.</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">Stripe API</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/abhay-tiwari/edulearn-pro" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="https://edulearn-pro.vercel.app" class="project-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-image project-image-2">
+                    <div class="project-overlay">
+                        <h4>DocSync Collaborate</h4>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>DocSync Collaborate - Real-time Editor</h3>
+                    <p>A powerful collaborative document editor similar to Google Docs with real-time synchronization across multiple users. Features include live cursor tracking, version history, rich text formatting, comments & mentions, and automatic cloud backup. Built with WebSockets for seamless real-time collaboration.</p>
+                    <div class="project-tags">
+                        <span class="tag">Vue.js</span>
+                        <span class="tag">WebSocket</span>
+                        <span class="tag">Firebase</span>
+                        <span class="tag">Quill Editor</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/abhay-tiwari/docsync-collaborate" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="https://docsync-collaborate.netlify.app" class="project-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-image project-image-3">
+                    <div class="project-overlay">
+                        <h4>TaskFlow PWA</h4>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>TaskFlow PWA - Progressive Web App</h3>
+                    <p>A fully-featured Progressive Web Application for task management with offline support, push notifications, and native app-like experience. Users can create tasks, set reminders, collaborate with teams, and sync data across devices. Optimized for mobile with service workers for offline functionality.</p>
+                    <div class="project-tags">
+                        <span class="tag">Next.js</span>
+                        <span class="tag">PWA</span>
+                        <span class="tag">Service Workers</span>
+                        <span class="tag">IndexedDB</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/abhay-tiwari/taskflow-pwa" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="https://taskflow-pwa.vercel.app" class="project-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card">
+                <div class="project-image project-image-4">
+                    <div class="project-overlay">
+                        <h4>CodeShare Hub</h4>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>CodeShare Hub - Code Snippet Platform</h3>
+                    <p>A modern code snippet sharing platform where developers can share, discover, and collaborate on code snippets. Features include syntax highlighting for 50+ languages, code execution environment, version control, user profiles, and a community rating system for popular snippets.</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Express.js</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">Prism.js</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/abhay-tiwari/codeshare-hub" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="https://codeshare-hub.netlify.app" class="project-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="project-card">
+                <div class="project-image project-image-5">
+                    <div class="project-overlay">
+                        <h4>FitTrack Analytics</h4>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>FitTrack Analytics - Fitness Tracking App</h3>
+                    <p>A comprehensive fitness tracking application that monitors workouts, nutrition, and health metrics. Features include workout logging, calorie tracking, progress charts, social challenges, and integration with popular fitness devices. Built with real-time data visualization and machine learning for personalized recommendations.</p>
+                    <div class="project-tags">
+                        <span class="tag">React Native</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">Chart.js</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/abhay-tiwari/fittrack-analytics" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="https://fittrack-analytics.vercel.app" class="project-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="project-card">
+                <div class="project-image project-image-6">
+                    <div class="project-overlay">
+                        <h4>ChatHub Messenger</h4>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>ChatHub Messenger - Real-time Chat App</h3>
+                    <p>A feature-rich real-time messaging application with group chats, voice calls, file sharing, and end-to-end encryption. Includes user authentication, online status, typing indicators, message reactions, and media support. Built with Socket.io for instant message delivery and WebRTC for peer-to-peer communication.</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Socket.io</span>
+                        <span class="tag">WebRTC</span>
+                        <span class="tag">Firebase</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/abhay-tiwari/chathub-messenger" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="https://chathub-messenger.vercel.app" class="project-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span>HTML/CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>React</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Vue.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span>Node.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Express.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>MongoDB</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 87%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>PostgreSQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Tools & Others</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span>Git/GitHub</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 93%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Docker</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>AWS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 82%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>WebSocket</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+<section id="experience" class="experience">
+    <div class="container">
+        <h2 class="section-title">Professional Experience</h2>
+        <div class="experience-intro">
+            <p>I have worked with leading tech companies and startups, contributing to innovative projects and growing my expertise across the full stack.</p>
+        </div>
+        <div class="timeline">
+            <!-- Experience 1 -->
+            <div class="timeline-item">
+                <div class="timeline-marker">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <h3>Senior Web Developer</h3>
+                        <span class="timeline-date">
+                            <i class="fas fa-calendar-alt"></i> 2025 - Present
+                        </span>
+                    </div>
+                    <p class="company">
+                        <i class="fas fa-building"></i> Tech Innovations Inc.
+                    </p>
+                    <p class="timeline-description">
+                        Leading frontend development for enterprise applications serving 50,000+ users. Architected scalable solutions using React and Node.js, improving application performance by 40%. Mentored 5 junior developers and established best practices for code quality and testing.
+                    </p>
+                    <div class="experience-achievements">
+                        <h4>Key Achievements:</h4>
+                        <ul>
+                            <li>Reduced page load time from 4.2s to 1.8s using code splitting and lazy loading</li>
+                            <li>Implemented CI/CD pipeline reducing deployment time by 60%</li>
+                            <li>Led migration of legacy codebase to React, improving maintainability</li>
+                            <li>Increased test coverage from 45% to 85%</li>
+                        </ul>
+                    </div>
+                    <div class="experience-skills">
+                        <span class="skill-badge">React</span>
+                        <span class="skill-badge">Node.js</span>
+                        <span class="skill-badge">TypeScript</span>
+                        <span class="skill-badge">AWS</span>
+                        <span class="skill-badge">Docker</span>
+                        <span class="skill-badge">Team Leadership</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience 2 -->
+            <div class="timeline-item">
+                <div class="timeline-marker">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <h3>Full Stack Developer</h3>
+                        <span class="timeline-date">
+                            <i class="fas fa-calendar-alt"></i> 2023 - 2024
+                        </span>
+                    </div>
+                    <p class="company">
+                        <i class="fas fa-building"></i> Digital Solutions Co.
+                    </p>
+                    <p class="timeline-description">
+                        Developed full-stack applications with React and Express.js for various clients. Implemented real-time features using WebSockets and optimized database queries resulting in 50% faster API response times. Collaborated with designers and product managers to deliver user-centric solutions.
+                    </p>
+                    <div class="experience-achievements">
+                        <h4>Key Achievements:</h4>
+                        <ul>
+                            <li>Built 7+ production-ready web applications</li>
+                            <li>Implemented real-time collaboration features using WebSockets</li>
+                            <li>Optimized MongoDB queries reducing database load by 45%</li>
+                            <li>Established REST API standards and documentation</li>
+                        </ul>
+                    </div>
+                    <div class="experience-skills">
+                        <span class="skill-badge">React</span>
+                        <span class="skill-badge">Express.js</span>
+                        <span class="skill-badge">MongoDB</span>
+                        <span class="skill-badge">WebSocket</span>
+                        <span class="skill-badge">PostgreSQL</span>
+                        <span class="skill-badge">REST APIs</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience 3 -->
+            <div class="timeline-item">
+                <div class="timeline-marker">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <h3>Junior Web Developer</h3>
+                        <span class="timeline-date">
+                            <i class="fas fa-calendar-alt"></i> 2022 - 2023
+                        </span>
+                    </div>
+                    <p class="company">
+                        <i class="fas fa-building"></i> StartUp Hub
+                    </p>
+                    <p class="timeline-description">
+                        Built responsive web applications using vanilla JavaScript and jQuery. Collaborated with designers to implement pixel-perfect UI designs. Participated in agile development process and contributed to 20+ projects. Gained hands-on experience with version control and deployment processes.
+                    </p>
+                    <div class="experience-achievements">
+                        <h4>Key Achievements:</h4>
+                        <ul>
+                            <li>Completed 20+ web projects with 100% on-time delivery</li>
+                            <li>Implemented responsive designs for mobile and desktop</li>
+                            <li>Fixed 200+ bugs and improved code quality</li>
+                            <li>Learned modern development practices and tools</li>
+                        </ul>
+                    </div>
+                    <div class="experience-skills">
+                        <span class="skill-badge">JavaScript</span>
+                        <span class="skill-badge">jQuery</span>
+                        <span class="skill-badge">HTML/CSS</span>
+                        <span class="skill-badge">Git</span>
+                        <span class="skill-badge">Responsive Design</span>
+                        <span class="skill-badge">Bootstrap</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience 4 -->
+            <div class="timeline-item">
+                <div class="timeline-marker">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <h3>Freelance Web Developer</h3>
+                        <span class="timeline-date">
+                            <i class="fas fa-calendar-alt"></i> 2023 - 2024
+                        </span>
+                    </div>
+                    <p class="company">
+                        <i class="fas fa-globe"></i> Self-Employed
+                    </p>
+                    <p class="timeline-description">
+                        Started freelancing journey building custom websites for small businesses and startups. Managed client relationships, gathered requirements, and delivered projects on time. Developed expertise in WordPress customization, static site generation, and e-commerce solutions.
+                    </p>
+                    <div class="experience-achievements">
+                        <h4>Key Achievements:</h4>
+                        <ul>
+                            <li>Completed 30+ freelance projects with 4.9/5 average rating</li>
+                            <li>Built e-commerce sites generating 100K+ in client revenue</li>
+                            <li>Developed custom WordPress plugins for clients</li>
+                            <li>Established strong client base with 80% repeat business</li>
+                        </ul>
+                    </div>
+                    <div class="experience-skills">
+                        <span class="skill-badge">WordPress</span>
+                        <span class="skill-badge">PHP</span>
+                        <span class="skill-badge">E-commerce</span>
+                        <span class="skill-badge">Client Management</span>
+                        <span class="skill-badge">Project Delivery</span>
+                        <span class="skill-badge">SEO</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Experience Stats -->
+        <div class="experience-stats">
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <div class="stat-info">
+                    <h4>30+</h4>
+                    <p>Projects Completed</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <div class="stat-info">
+                    <h4>30+</h4>
+                    <p>Happy Clients</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <div class="stat-info">
+                    <h4>4.9/5</h4>
+                    <p>Average Rating</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="stat-info">
+                    <h4>5+</h4>
+                    <p>Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+   <section id="contact" class="contact">
+    <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Let's Connect</h3>
+                <p>I'm always interested in hearing about new projects and opportunities. Feel free to reach out!</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <p>Email</p>
+                            <a href="mailto:006abhaytiwari@gmail.com">006abhaytiwari@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <p>Phone</p>
+                            <a href="tel:+917084361698">+91 7084361698</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <p>Location</p>
+                            <span>India</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com" class="social-link" title="GitHub" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com" class="social-link" title="LinkedIn" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://twitter.com" class="social-link" title="Twitter" target="_blank">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://codepen.io" class="social-link" title="CodePen" target="_blank">
+                        <i class="fab fa-codepen"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Updated Form with autocomplete attributes -->
+            <form class="contact-form" id="contactForm" novalidate>
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        placeholder="Enter your name"
+                        autocomplete="name"
+                        required
+                    >
+                    <span class="field-error" id="nameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+                    <span class="field-error" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input 
+                        type="text" 
+                        id="subject" 
+                        name="subject" 
+                        placeholder="Enter subject"
+                        autocomplete="off"
+                        required
+                    >
+                    <span class="field-error" id="subjectError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea 
+                        id="message" 
+                        name="message" 
+                        placeholder="Enter your message" 
+                        rows="6"
+                        autocomplete="off"
+                        required
+                    ></textarea>
+                    <span class="field-error" id="messageError"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+                <div id="formMessage" class="form-message"></div>
+            </form>
+        </div>
+    </div>
+</section>
